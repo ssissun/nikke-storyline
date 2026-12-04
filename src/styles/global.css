@@ -1373,6 +1373,7 @@ a.update-line-action { color: var(--coral); text-decoration: underline; text-und
   font-weight: 700;
   color: var(--ink-3);
 }
+.card .annot a { color: inherit; text-decoration: underline; }
 .card .annot strong { color: var(--ink); font-weight: 600; }
 .card .annot em { font-style: normal; color: var(--coral); font-weight: 600; }
 
