@@ -29,7 +29,7 @@ function spacing(node: TextNode, translated: string) {
   };
 }
 
-// 원본 HTML의 위치 정보로 표시 문구만 치환하고 ID·스크립트·링크는 보존한다.
+// 한국어 영상은 일본어판에서 링크를 제거하고 표시 문구만 번역한다.
 export function japaneseMarkup(html: string): string {
   const document = parseFragment(html, { sourceCodeLocationInfo: true });
   const replacements: { start: number; end: number; value: string }[] = [];
@@ -43,6 +43,13 @@ export function japaneseMarkup(html: string): string {
   function visit(node: DefaultTreeAdapterMap['node']) {
     if ('tagName' in node) {
       if (['script', 'style'].includes(node.tagName) || node.attrs.some(({ name }) => name === 'data-language-switch')) return;
+      if (node.tagName === 'a' && node.attrs.some(({ name }) => name === 'data-korean-video')) {
+        const location = node.sourceCodeLocation;
+        if (location?.startTag && location.endTag) {
+          replacements.push({ start: location.startTag.startOffset, end: location.startTag.endOffset, value: '' });
+          replacements.push({ start: location.endTag.startOffset, end: location.endTag.endOffset, value: '' });
+        }
+      }
       for (const attribute of node.attrs) {
         let translated = attribute.value;
         if (attributes.has(attribute.name)) translated = translate(attribute.value);

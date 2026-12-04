@@ -22,6 +22,6 @@ export const externalNotes: NoteCard[] = [
   {
     tag: '서브퀘스트',
     title: '블라블라 → 세르반',
-    body: '<strong>43지역 전까지</strong> 봐두는 것을 추천. 아카이브 없으니 주의.',
+    body: '<strong>43지역 전까지</strong> 봐두는 것을 추천. 아카이브 없으니 주의. <a href="https://youtu.be/vc0buRpMSKc" data-korean-video target="_blank" rel="noopener noreferrer">서브퀘스트 영상 보기</a>',
   },
 ];

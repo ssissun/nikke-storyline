@@ -137,7 +137,7 @@ export const timeline: TimelineItem[] = [
     ],
     expandedAnnotations: [
       '13지와 14지 사이의 이야기.',
-      '<a href="https://www.youtube.com/watch?v=vqh7x5YDyXo" target="_blank" rel="noopener noreferrer">관련 공식 유튜브: 전초기지 오늘은 쉽니다. 마리안 편</a>',
+      '<a href="https://www.youtube.com/watch?v=vqh7x5YDyXo" data-korean-video target="_blank" rel="noopener noreferrer">관련 공식 유튜브: 전초기지 오늘은 쉽니다. 마리안 편</a>',
     ],
   },
   {
@@ -402,7 +402,7 @@ export const timeline: TimelineItem[] = [
     ],
     expandedAnnotations: [
       '미니게임 진행에 시간 상당히 소요되므로 주의',
-      '<a href="https://www.youtube.com/watch?v=YDmf-zX68fE" target="_blank" rel="noopener noreferrer">관련 공식 유튜브: XXX명의 나유타</a>',
+      '<a href="https://www.youtube.com/watch?v=YDmf-zX68fE" data-korean-video target="_blank" rel="noopener noreferrer">관련 공식 유튜브: XXX명의 나유타</a>',
     ],
   },
   {
@@ -424,7 +424,7 @@ export const timeline: TimelineItem[] = [
     ],
     category: 'main',
     required: true,
-    annotations: ['세르반 서브퀘, DIRTY BACK YARD도 선감상 추천', '세르반 서브퀘는 아카이브 없음. 요약이 필요하면 아래 세르반 요약보기.'],
+    annotations: ['<a href="https://youtu.be/vc0buRpMSKc" data-korean-video target="_blank" rel="noopener noreferrer">세르반 서브퀘</a>, DIRTY BACK YARD도 선감상 추천', '세르반 서브퀘는 아카이브 없음. 요약이 필요하면 아래 세르반 요약보기.'],
   },
   {
     type: 'card',
